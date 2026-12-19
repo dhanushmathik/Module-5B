@@ -18,7 +18,28 @@ To create and display a **DataFrame** using the **Pandas** library in Python fro
 
 ## 💻 Program
 Add code here
+```
+import pandas as pd
+
+data = {
+    'Name': ['Arun', 'Bala', 'Chitra'],
+    'Age': [20, 21, 22],
+    'Marks': [85, 90, 95]
+}
+
+df = pd.DataFrame(data, index=['a', 'b', 'c'])
+
+print("DataFrame:")
+print(df)
+```
 
 ## Output
-
+```
+DataFrame:
+     Name  Age  Marks
+a    Arun   20     85
+b    Bala   21     90
+c  Chitra   22     95
+```
 ## Result
+Thus the output has been verified 
